@@ -1,0 +1,4 @@
+interface:
+  display_name: "在 Codex 中正确生图"
+  short_description: "规范使用 Codex 内置生图并交付可验证的项目图片"
+  default_prompt: "使用 $image-generation-workflow 在 Codex 环境中生成、验证并保存这张图片。"

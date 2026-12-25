@@ -1,0 +1,4 @@
+interface:
+  display_name: GPT Image 2.5 Style Library
+  short_description: Choose GPT Image 2.5 templates, styles, and prompt constraints.
+  default_prompt: Use the GPT Image 2.5 compatible style library to create a production-ready image prompt.

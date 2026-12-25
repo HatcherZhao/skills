@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Worktree 初始化"
+  short_description: "为全新项目初始化本机专用的四项工作树技能和发布流程"
+  default_prompt: "初始化当前项目的 worktree 技能组"
